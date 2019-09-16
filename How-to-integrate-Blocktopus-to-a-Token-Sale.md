@@ -62,4 +62,4 @@ Then he is able to send Ether to his Blocktopus wallet, and then exchange this E
 
 # Anti-Money Laundering / Counter-Terrorist Financing
 
-In case your business needs the verified users to be checked against AML/CTF sanctions lists, you need to let the Blocktopus team know which sanctions lists you want your verified users to be checked against.
+In case your business needs the verified users to be checked against AML/CTF sanctions lists, you need to notify the Blocktopus team about the sanctions lists you want your verified users to be checked against.
