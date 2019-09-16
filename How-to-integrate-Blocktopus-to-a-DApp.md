@@ -58,12 +58,16 @@ Once the user clicks on the confirmation link, his Blocktopus account gets verif
 
 💡 _This page's CSS can be modified in order to give a whitelisted feeling._
 
-Once the user submits all his documents he will receive an email with the outcome of the review and a link to his associated Blocktopus wallet:
+Once the user submits all his documents he will receive an email with the outcome of the review.
+In case the review was unsuccessful, the email will contain feedback on what needs to be done in order to submit a correct one.
+
+In case the KYC review was successful, the user will receive a ling to access his associated Blocktopus Wallet:
 
 ![](https://www.dropbox.com/s/5r84mrtkaahyac1/Screenshot%202019-09-17%20at%2000.16.57.png?raw=1)
 
-Now the identified user is able to send Ether to his Blocktopus wallet, and then send his funds to your Smart Contract.
+Now the identified user is able to send Ether to his Blocktopus Wallet, and then send his funds to your Smart Contract.
 
 # Anti-Money Laundering / Counter-Terrorist Financing
 
 In case your business needs the verified users to be checked against AML/CTF sanctions lists, you need to notify the Blocktopus team about the sanctions lists you want your verified users to be checked against.
+
