@@ -60,7 +60,7 @@ Once the user submits all his documents he will receive an email with the outcom
 
 ![](https://www.dropbox.com/s/5r84mrtkaahyac1/Screenshot%202019-09-17%20at%2000.16.57.png?raw=1)
 
-Then he is able to send Ether to his Blocktopus wallet, and then exchange this Ether for your Token Sale's tokens.
+Then he is able to send Ether to his Blocktopus wallet, and then send this funds to your Smart Contract.
 
 # Anti-Money Laundering / Counter-Terrorist Financing
 
