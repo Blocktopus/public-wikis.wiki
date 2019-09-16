@@ -11,6 +11,8 @@ Please follow the instructions in the sample crowdsale [here](https://github.com
 
 ⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds.**
 
+Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration of the Blocktopus web app and your Smart Contract.
+
 # User flow
 
 In order to embed Blocktopus' sign-up process that will initiate the KYC process in your landing page, add the following code in your web page:
