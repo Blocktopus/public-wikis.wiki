@@ -1,0 +1,55 @@
+# Smart contract integration
+
+Follow the instructions in the sample crowdsale [here](https://github.com/Blocktopus/blocktopus-guard).
+
+# User flow
+
+In order to embed Blocktopus' sign-up process that will initiate the KYC process in your landing page, add the following code in your web page:
+
+```
+<html>
+  <body>
+    <script>
+      // The following JavaScript resizes the iframe's height when Blocktopus' embedded page's height changes
+      window.addEventListener("message", receiveMessage, false);
+        
+      function receiveMessage(event) {
+        if (event.data.event_id == 'blocktopus_height') {
+          iframe = document.getElementById("blocktopus_iframe");
+          iframe.height = event.data.value + "px";
+        }
+      }
+    </script>
+
+    <iframe id='blocktopus_iframe' src="https://embed.blocktopus.io/token_buyers/sign_up?organization=REGISTERED_ORGANIZATION_NAME" width="100%" height="500px"/>
+    
+  </body>
+</html>
+```
+
+⚠️ In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io).
+
+The above snippet will embed the sign-up page of Blocktopus in your landing page as an iframe. Using this iframe the user is able to sign-up to Blocktopus by providing his email and password:
+
+![](https://www.dropbox.com/s/nkfjj5s7rqx2b5o/Screenshot%202019-09-16%20at%2023.47.13.png?raw=1)
+
+💡 _This page's CSS can be modified in order to give a whitelisted feeling._
+
+Once the user signs-up, he receives an email to confirm his email address:
+
+![](https://www.dropbox.com/s/hjim5ix0qq04xy2/Screenshot%202019-09-16%20at%2023.51.33.png?raw=1)
+
+💡 _This email's CSS can be modified in order to give a whitelisted feeling._
+
+Once the user clicks on the confirmation link, his Blocktopus accounts gets verified and he is automatically signed-in and redirected to his KYC panel:
+
+![](https://www.dropbox.com/s/e7xyv0zdla537lc/Screenshot%202019-09-17%20at%2000.07.56.png?raw=1)
+
+💡 _This page's CSS can be modified in order to give a whitelisted feeling._
+
+Once the user submits all his documents he will receive an email with the outcome of the review and a link to his associated Blocktopus wallet:
+
+![](https://www.dropbox.com/s/5r84mrtkaahyac1/Screenshot%202019-09-17%20at%2000.16.57.png?raw=1)
+
+Then he is able to send Ether to his Blocktopus wallet, and then exchange this Ether for your Token Sale's tokens.
+
