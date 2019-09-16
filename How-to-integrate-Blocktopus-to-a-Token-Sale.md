@@ -2,7 +2,7 @@
 
 Blocktopus protects your DApp from unverified Ether wallets. 
 The most common scenario is to protect a Token Sale from receiving funds from a non KYC'd user.
-Apart from user verification, Blocktopus also handle Anti-Money Laundering checks of the verified users and is location aware, meaning that it will also block attempts from locations that the DApp doesn't want to accept payments from (like i.e. the U.S. or China).
+Apart from user verification, Blocktopus also handles Anti-Money Laundering checks of the verified users and is location aware, meaning that it will also block attempts from locations that the DApp doesn't want to accept payments from (like i.e. the U.S. or China).
 
 # Smart contract integration
 
@@ -59,3 +59,6 @@ Once the user submits all his documents he will receive an email with the outcom
 
 Then he is able to send Ether to his Blocktopus wallet, and then exchange this Ether for your Token Sale's tokens.
 
+# Anti-Money Laundering / Counter-Terrorist Financing
+
+In case your business needs the verified users to be checked against AML/CTF sanctions lists, you need to let the Blocktopus team know which sanctions lists you want your verified users to be checked against.
