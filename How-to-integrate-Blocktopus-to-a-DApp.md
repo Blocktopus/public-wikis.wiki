@@ -9,7 +9,7 @@ Apart from user verification, Blocktopus also handles Anti-Money Laundering/Coun
 In order to make your Smart Contract _smarter_, you need to integrate Blocktopus' guard Solidity library.
 Please follow the instructions in the sample crowdsale [here](https://github.com/Blocktopus/blocktopus-guard).
 
-⚠️ Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds.
+⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds.**
 
 # User flow
 
@@ -36,7 +36,7 @@ In order to embed Blocktopus' sign-up process that will initiate the KYC process
 </html>
 ```
 
-⚠️ In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io).
+⚠️ **In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io).**
 
 The above snippet will embed the sign-up page of Blocktopus in your landing page as an iframe. Using this iframe the user is able to sign-up to Blocktopus by providing his email and password:
 
