@@ -48,7 +48,7 @@ Once the user signs-up, he receives an email to confirm his email address:
 
 💡 _This email's CSS can be modified in order to give a whitelisted feeling._
 
-Once the user clicks on the confirmation link, his Blocktopus accounts gets verified and he is automatically signed-in and redirected to his KYC panel:
+Once the user clicks on the confirmation link, his Blocktopus account gets verified and he is automatically signed-in and redirected to his KYC panel:
 
 ![](https://www.dropbox.com/s/e7xyv0zdla537lc/Screenshot%202019-09-17%20at%2000.07.56.png?raw=1)
 
