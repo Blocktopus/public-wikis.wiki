@@ -6,7 +6,8 @@ Apart from user verification, Blocktopus also handles Anti-Money Laundering/Coun
 
 # Smart contract integration
 
-Follow the instructions in the sample crowdsale [here](https://github.com/Blocktopus/blocktopus-guard).
+In order to make your Smart Contract _smarter_, you need to integrate Blocktopus' guard solidity library.
+Please follow the instructions in the sample crowdsale [here](https://github.com/Blocktopus/blocktopus-guard).
 
 # User flow
 
