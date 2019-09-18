@@ -64,9 +64,12 @@ Once the user clicks on the confirmation link, his Blocktopus account gets verif
 Once the user submits all his documents he will receive an email with the outcome of the review.
 In case the review was unsuccessful, the email will contain feedback on what needs to be done in order to submit a correct one.
 
-In case the KYC review was successful, the user will receive a ling to access his associated Blocktopus Wallet:
+In case the KYC review was successful, the user will receive a link to access his associated Blocktopus Wallet:
 
 ![](https://www.dropbox.com/s/5r84mrtkaahyac1/Screenshot%202019-09-17%20at%2000.16.57.png?raw=1)
+
+💡 _Each time a user gets successfully KYC'd, an Ether wallet is created and attached to his Blocktopus account. _
+
 
 Now the identified user is able to send Ether to his Blocktopus Wallet, and then send his funds to your Smart Contract.
 
