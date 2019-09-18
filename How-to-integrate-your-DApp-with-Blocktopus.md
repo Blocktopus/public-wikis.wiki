@@ -9,7 +9,7 @@ Apart from user verification, Blocktopus also performs periodic Anti-Money Laund
 In order to make your Smart Contract able to receive Ether from Blocktopus wallets, you need to integrate Blocktopus' guard Solidity library.
 Please follow the instructions in the sample crowd sale [here](https://github.com/Blocktopus/blocktopus-guard).
 
-⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds.**
+⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds ** ⚠️
 
 Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.io/) and your Smart Contract.
 
@@ -41,25 +41,25 @@ In order to embed Blocktopus' sign-up process that will initiate the KYC process
 </html>
 ```
 
-⚠️ **In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io).**
+⚠️ **In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io)** ⚠️
 
 Then this iframe will render the Blocktopus sign-up widget, where the user is able to sign-up to Blocktopus by providing his email and password:
 
 ![](https://www.dropbox.com/s/nkfjj5s7rqx2b5o/Screenshot%202019-09-16%20at%2023.47.13.png?raw=1)
 
-💡 _This page's CSS can be modified in order to give a white labeled feeling._
+💡 _This page's CSS can be modified in order to give a white labeled feeling_ 💡
 
 Once the user signs-up, he receives an email to confirm his email address:
 
 ![](https://www.dropbox.com/s/hjim5ix0qq04xy2/Screenshot%202019-09-16%20at%2023.51.33.png?raw=1)
 
-💡 _This email's CSS can be modified in order to give a white labeled feeling._
+💡 _This email's CSS can be modified in order to give a white labeled feeling_ 💡
 
 Once the user clicks on the confirmation link, his Blocktopus account gets verified and he is automatically signed-in and redirected to his KYC panel:
 
 ![](https://www.dropbox.com/s/e7xyv0zdla537lc/Screenshot%202019-09-17%20at%2000.07.56.png?raw=1)
 
-💡 _This page's CSS can be modified in order to give a white labeled feeling._
+💡 _This page's CSS can be modified in order to give a white labeled feeling_ 💡
 
 Once the user submits all his documents he will receive an email with the outcome of the review.
 In case the review was unsuccessful, the email will contain feedback on what needs to be done in order to submit a correct one.
@@ -70,7 +70,7 @@ In case the KYC review was successful, the user will receive a link to access hi
 
 ![](https://www.dropbox.com/s/idyvrhqcl7b0jj9/Screenshot%202019-09-18%20at%2004.53.52.png?raw=1)
 
-💡 _Each time a user gets successfully KYC'd, an Ether wallet is created and attached to his Blocktopus account._
+💡 _Each time a user gets successfully KYC'd, an Ether wallet is created and attached to his Blocktopus account_ 💡
 
 
 Now the identified user is able to send Ether to his Blocktopus Wallet, and then send his funds to your Smart Contract.
