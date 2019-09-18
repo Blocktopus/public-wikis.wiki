@@ -13,7 +13,7 @@ Please follow the instructions in the sample crowd sale [here](https://github.co
 
 Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.io/) and your Smart Contract.
 
-# White labeled user flow ingtegration
+# White labeled user flow integration
 
 The Blocktopus web app supports the end-to-end scenario of a user performing his KYC process and then sending funds to a Smart Contract. 
 The most common scenario so far though is that the Blocktopus partners want to whitelabel the Blocktopus sign-up process into the UX of their landing page.
