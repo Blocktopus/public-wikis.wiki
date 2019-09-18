@@ -66,6 +66,8 @@ In case the review was unsuccessful, the email will contain feedback on what nee
 
 In case the KYC review was successful, the user will receive a link to access his associated Blocktopus Wallet:
 
+![](https://www.dropbox.com/s/bodv4vaygpoucrs/Screenshot%202019-09-18%20at%2004.28.51.png?raw=1)
+
 ![](https://www.dropbox.com/s/5r84mrtkaahyac1/Screenshot%202019-09-17%20at%2000.16.57.png?raw=1)
 
 💡 _Each time a user gets successfully KYC'd, an Ether wallet is created and attached to his Blocktopus account._
