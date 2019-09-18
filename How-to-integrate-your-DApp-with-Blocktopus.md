@@ -9,7 +9,7 @@ Apart from user verification, Blocktopus also performs periodic Anti-Money Laund
 In order to make your Smart Contract able to receive Ether from Blocktopus wallets, you need to integrate Blocktopus' guard Solidity library.
 Please follow the instructions in the sample crowd sale [here](https://github.com/Blocktopus/blocktopus-guard).
 
-⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds ** ⚠️
+⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds** ⚠️
 
 Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.io/) and your Smart Contract.
 
