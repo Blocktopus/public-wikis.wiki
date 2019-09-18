@@ -43,7 +43,7 @@ In order to embed Blocktopus' sign-up process that will initiate the KYC process
 
 ⚠️ **In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io).**
 
-The above snippet will embed the sign-up page of Blocktopus in your landing page as an iframe. Using this iframe the user is able to sign-up to Blocktopus by providing his email and password:
+Then this iframe will render the Blocktopus sign-up widget, where the user is able to sign-up to Blocktopus by providing his email and password:
 
 ![](https://www.dropbox.com/s/nkfjj5s7rqx2b5o/Screenshot%202019-09-16%20at%2023.47.13.png?raw=1)
 
