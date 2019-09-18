@@ -16,7 +16,7 @@ Once the Blocktopus Guard library is integrated in your Smart Contract, [contact
 # User flow
 
 The Blocktopus web app supports the end-to-end scenario of a user performing his KYC process and then sending funds to a Smart Contract. 
-The most common scenario so far though is that the client wants to whitelabel the Blocktopus sign-up process into the UX of their landing page.
+The most common scenario so far though is that the Blocktopus partners want to whitelabel the Blocktopus sign-up process into the UX of their landing page.
 
 In order to embed Blocktopus' sign-up process that will initiate the KYC process in your landing page, add the following code in your web page:
 
