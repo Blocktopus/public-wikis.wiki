@@ -11,7 +11,7 @@ Please follow the instructions in the sample crowd sale [here](https://github.co
 
 ⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds.**
 
-Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration of the Blocktopus web app and your Smart Contract.
+Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.io/) and your Smart Contract.
 
 # User flow
 
