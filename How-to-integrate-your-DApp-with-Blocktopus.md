@@ -47,19 +47,19 @@ Then this iframe will render the Blocktopus sign-up widget, where the user is ab
 
 ![](https://www.dropbox.com/s/nkfjj5s7rqx2b5o/Screenshot%202019-09-16%20at%2023.47.13.png?raw=1)
 
-💡 _This page's CSS can be modified in order to give a white labelled feeling._
+💡 _This page's CSS can be modified in order to give a white labeled feeling._
 
 Once the user signs-up, he receives an email to confirm his email address:
 
 ![](https://www.dropbox.com/s/hjim5ix0qq04xy2/Screenshot%202019-09-16%20at%2023.51.33.png?raw=1)
 
-💡 _This email's CSS can be modified in order to give a white labelled feeling._
+💡 _This email's CSS can be modified in order to give a white labeled feeling._
 
 Once the user clicks on the confirmation link, his Blocktopus account gets verified and he is automatically signed-in and redirected to his KYC panel:
 
 ![](https://www.dropbox.com/s/e7xyv0zdla537lc/Screenshot%202019-09-17%20at%2000.07.56.png?raw=1)
 
-💡 _This page's CSS can be modified in order to give a white labelled feeling._
+💡 _This page's CSS can be modified in order to give a white labeled feeling._
 
 Once the user submits all his documents he will receive an email with the outcome of the review.
 In case the review was unsuccessful, the email will contain feedback on what needs to be done in order to submit a correct one.
