@@ -11,6 +11,10 @@ Please follow the instructions in the sample crowd sale [here](https://github.co
 
 ⚠️ **Don't forget to perform an audit on your Smart Contract since any bug can lead to catastrophic failures such as loss of the contract's funds** ⚠️
 
+The [BlocktopusGuard](https://github.com/Blocktopus/blocktopus-guard) Solidity library was audited by [Dedaub](https://www.dedaub.com/) on the 20th of September 2019.
+
+![](https://www.dropbox.com/s/oe4fxsdrm48u9yg/Screenshot%202019-09-23%20at%2018.37.37.png?raw=1)
+
 Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.io/) and your Smart Contract.
 
 # White labeled user flow integration
