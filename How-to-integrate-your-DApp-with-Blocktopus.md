@@ -15,7 +15,7 @@ The [BlocktopusGuard](https://github.com/Blocktopus/blocktopus-guard) Solidity l
 
 ![](https://www.dropbox.com/s/oe4fxsdrm48u9yg/Screenshot%202019-09-23%20at%2018.37.37.png?raw=1)
 
-Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.io) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.io/) and your Smart Contract.
+Once the Blocktopus Guard library is integrated in your Smart Contract, [contact Blocktopus](mailto:support@blocktopus.ai) in order to set up a tenant for your organization which will enable the end-to-end integration between the Blocktopus [web app](https://blocktopus.ai/) and your Smart Contract.
 
 # White labeled user flow integration
 
@@ -39,13 +39,13 @@ In order to embed Blocktopus' sign-up process that will initiate the KYC process
       }
     </script>
 
-    <iframe id='blocktopus_iframe' src="https://embed.blocktopus.io/token_buyers/sign_up?organization=REGISTERED_ORGANIZATION_NAME" width="100%" height="500px"/>
+    <iframe id='blocktopus_iframe' src="https://embed.blocktopus.ai/token_buyers/sign_up?organization=REGISTERED_ORGANIZATION_NAME" width="100%" height="500px"/>
     
   </body>
 </html>
 ```
 
-⚠️ **In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.io)** ⚠️
+⚠️ **In order to register your organization in Blocktopus and get your REGISTERED_ORGANIZATION_NAME, [contact the Blocktopus support](mailto:support@blocktopus.ai)** ⚠️
 
 Then this iframe will render the Blocktopus sign-up widget, where the user is able to sign-up to Blocktopus by providing his email and password:
 
