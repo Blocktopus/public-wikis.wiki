@@ -39,7 +39,7 @@ In order to embed Blocktopus' sign-up process that will initiate the KYC process
       }
     </script>
 
-    <iframe id='blocktopus_iframe' src="https://embed.blocktopus.ai/token_buyers/sign_up?organization=REGISTERED_ORGANIZATION_NAME" width="100%" height="500px"/>
+    <iframe id='blocktopus_iframe' src="https://embed.blocktopus.ai/users/sign_up?organization=REGISTERED_ORGANIZATION_NAME" width="100%" height="500px"/>
     
   </body>
 </html>
